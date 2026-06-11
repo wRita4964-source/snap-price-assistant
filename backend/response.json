@@ -1,0 +1,945 @@
+{
+  "code": 0,
+  "data": {
+    "total": 52,
+    "items": [
+      {
+        "id": "cup_083",
+        "name": "膳魔师 保温杯 黑色 500ml",
+        "category": "保温杯",
+        "brand": "膳魔师",
+        "color": "黑色",
+        "style": "便携保温",
+        "price": 70,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.5,
+        "sales": 6000,
+        "tags": [
+          "热销",
+          "好评"
+        ],
+        "image_url": "https://example.com/cups/83.jpg"
+      },
+      {
+        "id": "cup_082",
+        "name": "膳魔师 保温杯 黑色 500ml",
+        "category": "保温杯",
+        "brand": "膳魔师",
+        "color": "黑色",
+        "style": "便携保温",
+        "price": 85,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.5,
+        "sales": 6000,
+        "tags": [
+          "热销",
+          "好评"
+        ],
+        "image_url": "https://example.com/cups/82.jpg"
+      },
+      {
+        "id": "cloth_058",
+        "name": "Nike 圆领T恤 黑色 男女同款",
+        "category": "T恤/卫衣",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "休闲运动",
+        "price": 97.5,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.4,
+        "sales": 12000,
+        "tags": [
+          "爆款",
+          "包邮"
+        ],
+        "image_url": "https://example.com/clothing/58.jpg"
+      },
+      {
+        "id": "cup_081",
+        "name": "膳魔师 保温杯 黑色 500ml",
+        "category": "保温杯",
+        "brand": "膳魔师",
+        "color": "黑色",
+        "style": "便携保温",
+        "price": 100,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.5,
+        "sales": 6000,
+        "tags": [
+          "304不锈钢",
+          "24小时保温"
+        ],
+        "image_url": "https://example.com/cups/81.jpg"
+      },
+      {
+        "id": "cloth_057",
+        "name": "Nike 圆领T恤 黑色 男女同款",
+        "category": "T恤/卫衣",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "休闲运动",
+        "price": 120,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.4,
+        "sales": 12000,
+        "tags": [
+          "爆款",
+          "包邮"
+        ],
+        "image_url": "https://example.com/clothing/57.jpg"
+      },
+      {
+        "id": "cloth_056",
+        "name": "Nike 圆领T恤 黑色 男女同款",
+        "category": "T恤/卫衣",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "休闲运动",
+        "price": 150,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.4,
+        "sales": 12000,
+        "tags": [
+          "纯棉",
+          "透气"
+        ],
+        "image_url": "https://example.com/clothing/56.jpg"
+      },
+      {
+        "id": "cloth_076",
+        "name": "Nike POLO衫 黑色 男女同款",
+        "category": "T恤/卫衣",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "休闲运动",
+        "price": 214.5,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.4,
+        "sales": 18000,
+        "tags": [
+          "爆款",
+          "包邮"
+        ],
+        "image_url": "https://example.com/clothing/76.jpg"
+      },
+      {
+        "id": "cloth_075",
+        "name": "Nike POLO衫 黑色 男女同款",
+        "category": "T恤/卫衣",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "休闲运动",
+        "price": 264,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.4,
+        "sales": 18000,
+        "tags": [
+          "爆款",
+          "包邮"
+        ],
+        "image_url": "https://example.com/clothing/75.jpg"
+      },
+      {
+        "id": "cup_100",
+        "name": "膳魔师 保温杯 黑色 500ml",
+        "category": "保温杯",
+        "brand": "膳魔师",
+        "color": "黑色",
+        "style": "便携保温",
+        "price": 289,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.6,
+        "sales": 9600,
+        "tags": [
+          "热销",
+          "好评"
+        ],
+        "image_url": "https://example.com/cups/100.jpg"
+      },
+      {
+        "id": "cloth_074",
+        "name": "Nike POLO衫 黑色 男女同款",
+        "category": "T恤/卫衣",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "休闲运动",
+        "price": 330,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.4,
+        "sales": 18000,
+        "tags": [
+          "纯棉",
+          "透气"
+        ],
+        "image_url": "https://example.com/clothing/74.jpg"
+      },
+      {
+        "id": "cup_099",
+        "name": "膳魔师 保温杯 黑色 500ml",
+        "category": "保温杯",
+        "brand": "膳魔师",
+        "color": "黑色",
+        "style": "便携保温",
+        "price": 340,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.6,
+        "sales": 9600,
+        "tags": [
+          "304不锈钢",
+          "24小时保温"
+        ],
+        "image_url": "https://example.com/cups/99.jpg"
+      },
+      {
+        "id": "shoe_003",
+        "name": "Nike Air Max 270 黑色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "运动休闲",
+        "price": 375,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.5,
+        "sales": 5000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/3.jpg"
+      },
+      {
+        "id": "shoe_006",
+        "name": "Adidas Air Force 1 白色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Adidas",
+        "color": "白色",
+        "style": "运动休闲",
+        "price": 412.5,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.6,
+        "sales": 5500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/6.jpg"
+      },
+      {
+        "id": "shoe_002",
+        "name": "Nike Air Max 270 黑色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "运动休闲",
+        "price": 425,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.5,
+        "sales": 5000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/2.jpg"
+      },
+      {
+        "id": "shoe_009",
+        "name": "New Balance Ultraboost 灰色款运动鞋",
+        "category": "运动鞋",
+        "brand": "New Balance",
+        "color": "灰色",
+        "style": "运动休闲",
+        "price": 450,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.7,
+        "sales": 6000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/9.jpg"
+      },
+      {
+        "id": "shoe_005",
+        "name": "Adidas Air Force 1 白色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Adidas",
+        "color": "白色",
+        "style": "运动休闲",
+        "price": 467.5,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.6,
+        "sales": 5500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/5.jpg"
+      },
+      {
+        "id": "shoe_012",
+        "name": "Puma 574 蓝色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Puma",
+        "color": "蓝色",
+        "style": "运动休闲",
+        "price": 487.5,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.8,
+        "sales": 6500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/12.jpg"
+      },
+      {
+        "id": "shoe_001",
+        "name": "Nike Air Max 270 黑色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "运动休闲",
+        "price": 500,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.5,
+        "sales": 5000,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/1.jpg"
+      },
+      {
+        "id": "shoe_008",
+        "name": "New Balance Ultraboost 灰色款运动鞋",
+        "category": "运动鞋",
+        "brand": "New Balance",
+        "color": "灰色",
+        "style": "运动休闲",
+        "price": 510,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.7,
+        "sales": 6000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/8.jpg"
+      },
+      {
+        "id": "shoe_015",
+        "name": "Asics Suede Classic 红色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Asics",
+        "color": "红色",
+        "style": "运动休闲",
+        "price": 525,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.9,
+        "sales": 7000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/15.jpg"
+      },
+      {
+        "id": "shoe_004",
+        "name": "Adidas Air Force 1 白色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Adidas",
+        "color": "白色",
+        "style": "运动休闲",
+        "price": 550,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.6,
+        "sales": 5500,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/4.jpg"
+      },
+      {
+        "id": "shoe_011",
+        "name": "Puma 574 蓝色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Puma",
+        "color": "蓝色",
+        "style": "运动休闲",
+        "price": 552.5,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.8,
+        "sales": 6500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/11.jpg"
+      },
+      {
+        "id": "shoe_018",
+        "name": "Reebok Gel-Kayano 绿色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Reebok",
+        "color": "绿色",
+        "style": "运动休闲",
+        "price": 562.5,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.5,
+        "sales": 7500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/18.jpg"
+      },
+      {
+        "id": "shoe_014",
+        "name": "Asics Suede Classic 红色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Asics",
+        "color": "红色",
+        "style": "运动休闲",
+        "price": 595,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.9,
+        "sales": 7000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/14.jpg"
+      },
+      {
+        "id": "shoe_007",
+        "name": "New Balance Ultraboost 灰色款运动鞋",
+        "category": "运动鞋",
+        "brand": "New Balance",
+        "color": "灰色",
+        "style": "运动休闲",
+        "price": 600,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.7,
+        "sales": 6000,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/7.jpg"
+      },
+      {
+        "id": "shoe_021",
+        "name": "Nike Air Max 270 黑色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "运动休闲",
+        "price": 600,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.6,
+        "sales": 8000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/21.jpg"
+      },
+      {
+        "id": "shoe_017",
+        "name": "Reebok Gel-Kayano 绿色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Reebok",
+        "color": "绿色",
+        "style": "运动休闲",
+        "price": 637.5,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.5,
+        "sales": 7500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/17.jpg"
+      },
+      {
+        "id": "shoe_024",
+        "name": "Adidas Air Force 1 白色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Adidas",
+        "color": "白色",
+        "style": "运动休闲",
+        "price": 637.5,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.7,
+        "sales": 8500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/24.jpg"
+      },
+      {
+        "id": "earphone_103",
+        "name": "Apple AirPods Pro 黑色 降噪耳机",
+        "category": "耳机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "主动降噪",
+        "price": 640,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.6,
+        "sales": 7000,
+        "tags": [
+          "热销",
+          "包邮"
+        ],
+        "image_url": "https://example.com/earphones/103.jpg"
+      },
+      {
+        "id": "shoe_010",
+        "name": "Puma 574 蓝色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Puma",
+        "color": "蓝色",
+        "style": "运动休闲",
+        "price": 650,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.8,
+        "sales": 6500,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/10.jpg"
+      },
+      {
+        "id": "shoe_027",
+        "name": "New Balance Ultraboost 灰色款运动鞋",
+        "category": "运动鞋",
+        "brand": "New Balance",
+        "color": "灰色",
+        "style": "运动休闲",
+        "price": 675,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.8,
+        "sales": 9000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/27.jpg"
+      },
+      {
+        "id": "shoe_020",
+        "name": "Nike Air Max 270 黑色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "运动休闲",
+        "price": 680,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.6,
+        "sales": 8000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/20.jpg"
+      },
+      {
+        "id": "shoe_013",
+        "name": "Asics Suede Classic 红色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Asics",
+        "color": "红色",
+        "style": "运动休闲",
+        "price": 700,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.9,
+        "sales": 7000,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/13.jpg"
+      },
+      {
+        "id": "shoe_030",
+        "name": "Puma 574 蓝色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Puma",
+        "color": "蓝色",
+        "style": "运动休闲",
+        "price": 712.5,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.9,
+        "sales": 9500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/30.jpg"
+      },
+      {
+        "id": "earphone_102",
+        "name": "Apple AirPods Pro 黑色 降噪耳机",
+        "category": "耳机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "主动降噪",
+        "price": 720,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.6,
+        "sales": 7000,
+        "tags": [
+          "热销",
+          "包邮"
+        ],
+        "image_url": "https://example.com/earphones/102.jpg"
+      },
+      {
+        "id": "shoe_023",
+        "name": "Adidas Air Force 1 白色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Adidas",
+        "color": "白色",
+        "style": "运动休闲",
+        "price": 722.5,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.7,
+        "sales": 8500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/23.jpg"
+      },
+      {
+        "id": "shoe_016",
+        "name": "Reebok Gel-Kayano 绿色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Reebok",
+        "color": "绿色",
+        "style": "运动休闲",
+        "price": 750,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.5,
+        "sales": 7500,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/16.jpg"
+      },
+      {
+        "id": "shoe_026",
+        "name": "New Balance Ultraboost 灰色款运动鞋",
+        "category": "运动鞋",
+        "brand": "New Balance",
+        "color": "灰色",
+        "style": "运动休闲",
+        "price": 765,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.8,
+        "sales": 9000,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/26.jpg"
+      },
+      {
+        "id": "shoe_019",
+        "name": "Nike Air Max 270 黑色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Nike",
+        "color": "黑色",
+        "style": "运动休闲",
+        "price": 800,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.6,
+        "sales": 8000,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/19.jpg"
+      },
+      {
+        "id": "earphone_101",
+        "name": "Apple AirPods Pro 黑色 降噪耳机",
+        "category": "耳机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "主动降噪",
+        "price": 800,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.6,
+        "sales": 7000,
+        "tags": [
+          "降噪",
+          "蓝牙5.0"
+        ],
+        "image_url": "https://example.com/earphones/101.jpg"
+      },
+      {
+        "id": "shoe_029",
+        "name": "Puma 574 蓝色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Puma",
+        "color": "蓝色",
+        "style": "运动休闲",
+        "price": 807.5,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.9,
+        "sales": 9500,
+        "tags": [
+          "热销",
+          "好评如潮"
+        ],
+        "image_url": "https://example.com/shoes/29.jpg"
+      },
+      {
+        "id": "shoe_022",
+        "name": "Adidas Air Force 1 白色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Adidas",
+        "color": "白色",
+        "style": "运动休闲",
+        "price": 850,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.7,
+        "sales": 8500,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/22.jpg"
+      },
+      {
+        "id": "shoe_025",
+        "name": "New Balance Ultraboost 灰色款运动鞋",
+        "category": "运动鞋",
+        "brand": "New Balance",
+        "color": "灰色",
+        "style": "运动休闲",
+        "price": 900,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.8,
+        "sales": 9000,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/25.jpg"
+      },
+      {
+        "id": "shoe_028",
+        "name": "Puma 574 蓝色款运动鞋",
+        "category": "运动鞋",
+        "brand": "Puma",
+        "color": "蓝色",
+        "style": "运动休闲",
+        "price": 950,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.9,
+        "sales": 9500,
+        "tags": [
+          "正品保证",
+          "包邮"
+        ],
+        "image_url": "https://example.com/shoes/28.jpg"
+      },
+      {
+        "id": "earphone_120",
+        "name": "Apple AirPods Pro 黑色 降噪耳机",
+        "category": "耳机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "主动降噪",
+        "price": 1800,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.8,
+        "sales": 11200,
+        "tags": [
+          "热销",
+          "包邮"
+        ],
+        "image_url": "https://example.com/earphones/120.jpg"
+      },
+      {
+        "id": "earphone_119",
+        "name": "Apple AirPods Pro 黑色 降噪耳机",
+        "category": "耳机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "主动降噪",
+        "price": 2000,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.8,
+        "sales": 11200,
+        "tags": [
+          "降噪",
+          "蓝牙5.0"
+        ],
+        "image_url": "https://example.com/earphones/119.jpg"
+      },
+      {
+        "id": "phone_033",
+        "name": "Apple iPhone 15 黑色 256GB",
+        "category": "手机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "智能手机",
+        "price": 2640,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.6,
+        "sales": 8000,
+        "tags": [
+          "全国联保",
+          "热销"
+        ],
+        "image_url": "https://example.com/phones/33.jpg"
+      },
+      {
+        "id": "phone_032",
+        "name": "Apple iPhone 15 黑色 256GB",
+        "category": "手机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "智能手机",
+        "price": 2850,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.6,
+        "sales": 8000,
+        "tags": [
+          "全国联保",
+          "热销"
+        ],
+        "image_url": "https://example.com/phones/32.jpg"
+      },
+      {
+        "id": "phone_031",
+        "name": "Apple iPhone 15 黑色 256GB",
+        "category": "手机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "智能手机",
+        "price": 3000,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.6,
+        "sales": 8000,
+        "tags": [
+          "5G",
+          "官方正品"
+        ],
+        "image_url": "https://example.com/phones/31.jpg"
+      },
+      {
+        "id": "phone_051",
+        "name": "Apple iPhone 15 黑色 256GB",
+        "category": "手机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "智能手机",
+        "price": 5280,
+        "platform": "拼多多",
+        "shop_type": "普通店铺",
+        "rating": 4.8,
+        "sales": 12800,
+        "tags": [
+          "全国联保",
+          "热销"
+        ],
+        "image_url": "https://example.com/phones/51.jpg"
+      },
+      {
+        "id": "phone_050",
+        "name": "Apple iPhone 15 黑色 256GB",
+        "category": "手机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "智能手机",
+        "price": 5700,
+        "platform": "天猫",
+        "shop_type": "专营店",
+        "rating": 4.8,
+        "sales": 12800,
+        "tags": [
+          "全国联保",
+          "热销"
+        ],
+        "image_url": "https://example.com/phones/50.jpg"
+      },
+      {
+        "id": "phone_049",
+        "name": "Apple iPhone 15 黑色 256GB",
+        "category": "手机",
+        "brand": "Apple",
+        "color": "黑色",
+        "style": "智能手机",
+        "price": 6000,
+        "platform": "京东",
+        "shop_type": "官方旗舰店",
+        "rating": 4.8,
+        "sales": 12800,
+        "tags": [
+          "5G",
+          "官方正品"
+        ],
+        "image_url": "https://example.com/phones/49.jpg"
+      }
+    ]
+  },
+  "message": "搜索成功"
+}
